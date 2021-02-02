@@ -1,4 +1,7 @@
 I've chones CJMCU-5102 DAC https://pl.aliexpress.com/i/32946672788.html
+
+![](https://github.com/reverbrick/contour/blob/main/Wiki%20images/dac.jpeg?raw=true)
+
 It is cheap, simple to get up and running, so:
 
 DAC Connections
