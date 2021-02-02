@@ -8,3 +8,4 @@ Wiring as follows:
 - SCK -> 22
 
 Interrupts to be checked.
+Trill should run on the same bus. We'll see.
