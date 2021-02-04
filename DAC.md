@@ -14,4 +14,4 @@ DAC Connections
 - LCK -> 25
 - FMT -> GND
 
-Arduino example using this dac is here: https://github.com/reverbrick/contour/tree/main/Arduino/esp32sawtooth
+Arduino example using this dac is here: https://github.com/reverbrick/contour/tree/main/Programs/TestTone
