@@ -1,3 +1,3 @@
-Cheapest option is ESP32 DevkitC v4 WROVER
+I've completed ESP32 based core prototype.
 
-![](https://github.com/reverbrick/contour/blob/main/Wiki%20images/esp32.jpg?raw=true)
+![](https://github.com/reverbrick/contour/blob/main/Wiki%20images/esp32_prototype.jpg?raw=true)
